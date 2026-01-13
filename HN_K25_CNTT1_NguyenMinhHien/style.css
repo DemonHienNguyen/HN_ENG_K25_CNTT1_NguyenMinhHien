@@ -1,0 +1,65 @@
+* {
+    font-family: cursive;
+    background-color: #fff7ed;
+}
+
+header h1 {
+    color: #92400e;
+    text-align: center;
+    background-color: #fde68a;
+}
+
+.div--menu {
+    text-align: center;
+    padding: auto;
+    background-color: #fed7aa;
+}
+
+.div--menu a {
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 16px;
+    color: #92400e;
+    background-color: #fed7aa;
+}
+
+.div--menu a:hover {
+    color: white;
+    background-color: #92400e;
+}
+
+.Somthing {
+    text-align: center;
+}
+
+.section--display div {
+    background-color: white;
+    padding: auto;
+}
+
+.section--display div p,
+h2,
+ul,
+ol,
+li {
+    background-color: white;
+}
+
+.section--intro h2 {
+    color: #92400e;
+}
+
+.section--intro ol li:hover {
+    color: yellow;
+    background-color: #78350f;
+}
+
+footer {
+    background-color: #78350f;
+    padding: auto;
+}
+footer p {
+    background-color: #78350f;
+    color: white;
+    text-align: center;
+}
